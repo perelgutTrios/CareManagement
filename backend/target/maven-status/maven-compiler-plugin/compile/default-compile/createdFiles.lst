@@ -1,0 +1,4 @@
+com\caremanagement\Application.class
+com\caremanagement\controller\AuthController.class
+com\caremanagement\model\User.class
+com\caremanagement\repository\UserRepository.class
